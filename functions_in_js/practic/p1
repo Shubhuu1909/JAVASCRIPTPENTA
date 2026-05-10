@@ -1,0 +1,3 @@
+//converting a normal func into arrow func
+let squre =(a,b)=>
+{
